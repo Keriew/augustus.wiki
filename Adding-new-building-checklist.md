@@ -22,6 +22,6 @@
 2. In `building/figure.c`, create a function to spawn figures for the building, and invoke the function in `building_figure_generate()`. `spawn_labor_seeker` needs to be called in order to generate a labor seeker. This is still needed with global labor pool.
 
 ## Add city sound
-1. In `sound/city.c' assign a sound channel to the new building type.
+1. In `sound/city.c` assign a sound channel to the new building type.
 
 There goes the skeleton of a new building. Work your way to implement its functionality!
