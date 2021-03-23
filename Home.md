@@ -1,0 +1,1 @@
+Augustus is a fork of the [Julius project](https://github.com/bvschaik/julius), _Caesar 3_ clone that intends to incorporate gameplay changes.
