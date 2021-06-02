@@ -2,6 +2,6 @@ Augustus is a fork of the [Julius project](https://github.com/bvschaik/julius), 
 
 ## For developers:
 
-- [Coding conventions used in the project](../Coding-Conventions).
+- [Coding conventions used in the project](../Coding-conventions).
 - [Steps needed to add a new building](../Adding-a-new-building-checklist).
 
