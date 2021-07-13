@@ -14,6 +14,9 @@
 ## Place the building
 1. Add entry in `building/construction_building.c:add_to_map`.
 
+## Set the building image
+1. Add the building image `building/image.c`
+
 ## Pop-up building info window
 1. Add entry in `window/building_info.c:draw_background`. Implement the actual draw function in the corresponding file.
 
