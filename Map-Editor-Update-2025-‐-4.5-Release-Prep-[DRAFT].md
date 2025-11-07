@@ -121,9 +121,8 @@ This means that clicking either of parameters `Corner 1` or `Corner 2` will laun
 <img src="https://github.com/user-attachments/assets/0c2fbc1f-1ba8-475d-8b50-962dcbe6df8c" width="900"/>
 
 Selected area can be changed, and selected terrains will stay highlighted in the editor with an appropriate tooltip showing which event is associated with this area.
+
 ---
-
-
 ## 3. New Conditions, Actions and city properties
 
 Conditions:
